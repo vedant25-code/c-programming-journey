@@ -1,0 +1,44 @@
+# include <stdio.h>
+int main() {
+    int a,b,c,d;
+    a=b=c=d=10; // multiple assignment in c programming.
+    printf("%d %d %d %d\n",a,b,c,d);
+    int x=5,y=11;
+    int div=y/x; // division operator in c programming.
+    printf("%d\n",div); //will print 2 because it will take only integer part of the division.
+    int w=11,t=6;
+    float div1=(float)w/t; // type casting in c programming. it will convert integer to float.
+    printf("%f\n",div1); // will print 1.833333 because it will take float part of the division.
+    int e=5,f=3,g=2;
+    printf("the values of e*f-g is %d\n",e*f-g); // will print 13 because it will first multiply e and f then subtract g from the result.
+    // type casting
+    int n=5;
+    float m=2.5;
+    n=(int)m; // type casting in c programming. it will convert float to integer.
+    printf("%d\n",n); // will print 2 because it will take only integer part of the float value.
+     /*problems
+    1. area of rectangle
+    2. area of circle 
+    3. coversion of temperature
+    4. simple calculator
+    */
+   //1
+   int length, width;
+   printf("Enter length and width of rectangle: ");
+   scanf("%d %d", &length, &width);
+   int area_rectangle = length * width;
+   printf("Area of rectangle: %d\n", area_rectangle);
+   //2
+   int rad = 6;
+   float area_circle = 3.14 * rad * rad;
+   printf("area of circle with radius %d is %f\n", rad, area_circle);
+   //3}
+   float temp_c=37.0,f;
+    f = (temp_c * 9/5) + 32;
+    printf("Temperature in Fahrenheit: %f\n", f);
+   //4
+   int principal=5000, rate=5, time=2;
+   float simple_interest = (principal * rate * time) / 100;
+    printf("Simple Interest: %f\n", simple_interest);
+     return 0;
+}
