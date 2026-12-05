@@ -1,0 +1,43 @@
+#include <stdio.h>   // there is only one main function in c programming.
+
+
+int main() {
+    printf("Hello, World!\n");
+    printf("This program is written in C11 standard.\n");
+    // data types
+    int a = 10;
+    int b = 20;
+    int sum = a + b;
+    printf("%d\n", sum); // %d is used to print integer values in C programming.
+    float c = 3.14;
+    printf("%f\n", c); // %f is used to print float values in C programming.
+    char d = 'A';
+    char e = 'B';
+    printf("%c %c\n", d, e); // %c is used to print character values in C programming
+    float r=5.5;
+    float k=2.5;
+    printf("%f\n", r*k); // %f is used to print float values in C programming.
+    // for printing whole name
+    char t[] ="vedant";
+    char s[] = "ferfe";
+    printf("%s %s",t,s);
+        
+
+    // memory storage of data types. Ram stores data in bytes. 1 byte = 8 bits. 1 bit can store either 0 or 1. So, 1 byte can store 2^8 = 256 values. The size of data types in C programming is as follows:
+    printf("%zu bytes\n", sizeof(int)); // 4 bytes
+    printf("%zu bytes\n", sizeof(float)); // 4 bytes
+    printf("%zu byte\n", sizeof(char)); // 1 byte
+    printf("%zu bytes\n", sizeof(double)); // 8 bytes
+    //recieving input from user
+    int num1, num2; 
+    printf("Enter two numbers: ");
+    scanf("%d %d", &num1, &num2); // %d is used to receive integer values in C programming.
+    printf("You entered: %d and %d\n", num1, num2); //& is used to get the address of the variable in C programming.
+    char et,al;
+    scanf(" %c %c", &et, &al); // %c is used to receive character values in C programming.
+    printf("You entered: %c and %c\n", et, al);
+    char v[20], w[20];
+    scanf("%s %s", v, w); // %s is used to receive string. jo need to use & in scanf for string. %s is used to receive string values in C programming.
+    printf("You entered: %s and %s\n", v, w);
+    return 0;
+    }
