@@ -1,0 +1,107 @@
+//conditionals
+#include <stdio.h>
+int main() {
+    int a=23,b=47;
+    if(a>b) {
+        printf("%d is greater than %d\n",a,b);
+    } 
+    else {
+        printf("%d is greater than %d\n",b,a);
+    }
+    int age = 18;
+    if(age%2==0) {
+        printf("age is even\n");
+    } 
+    else {
+        printf("age is odd\n");
+    }
+    //Non-zero values are considered true in C programming.
+    if(5) {
+        printf("5 is true\n");
+    } 
+    else {
+        printf("5 is false\n");
+    }   
+    //relational operators are ==, !=, >, <, >=, <=
+    int x=5,y=10;   
+    if (x==y) {
+        printf("x is equal to y\n");
+    } 
+    else {
+        printf("x is not equal to y\n");
+    }
+    //logical operators are &&, ||, !
+    int f=1,g=0;
+    printf("a and b is %d\n",a&&b); // will print 0 because a is true and b is false.
+    printf("a or b is %d\n",a||b); // will print 1 because a is true and b is false.
+    printf("not a is %d\n",!a); // will print 0 because a is true.
+    if(f && g) {
+        printf("f and g is true\n");
+    } 
+    else {
+        printf("f and g is false\n");
+    }
+    int agee = 45;
+    if(agee>=18 && agee<=60) {
+        printf("age is between 18 and 60\n");
+    } 
+    else if (agee<18) {
+        printf("age is less than 18\n");
+    } 
+    else if (agee>60) {
+        printf("age is greater than 60\n");
+    } 
+    else
+    {
+        printf("age is not between 18 and 60\n");
+    }
+    int p;
+    printf("Enter a:");
+    scanf("%d",&p);
+
+
+    switch(a) {
+        case 1:
+            printf("a is 1\n");
+            break;
+        case 2:
+            printf("a is 2\n");
+            break;
+        case 3:
+            printf("a is 3\n");
+            break;
+        default:
+            printf("a is not 1, 2 or 3\n");
+    }
+    //pass or fail
+    int mark1, mark2, mark3;
+    printf("Enter marks of 3 subjects: ");
+    scanf("%d %d %d", &mark1, &mark2, &mark3);
+    if(mark1>=33 && mark2>=33 && mark3>=33) {
+        printf("You have passed\n");
+    } 
+    else if(mark1+mark2+mark3/100>=40) {
+        printf("You have passed\n");
+    }
+    else {
+        printf("You have failed\n");
+    }
+    //Tax problem
+    int income,tax=0;
+    printf("Enter your income: ");
+    scanf("%d",&income);
+    if(income<=250000) {
+        tax=0;
+    } 
+    else if(income>250000 && income<=500000) {
+        tax=(income-250000)*5/100;
+    } 
+    else if(income>500000 && income<=1000000) {
+        tax=(income-500000)*20/100 + 12500;
+    } 
+    else {
+        tax=(income-1000000)*30/100 + 112500;
+    }
+    printf("Your tax is: %d\n",tax);
+    return 0;
+    }
